@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Freelance portfolio showcasing QA testing, web development, API creation, and software development services."
+    />
+    <meta
+      name="keywords"
+      content="QA testing, web development, API creation, software development, freelance portfolio"
+    />
+    <meta name="author" content="XLB Studio" />
+    <title>XLB Studio</title>
+    <link rel="icon" type="image/png" href="/resources/img/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">XLB Studio</div>
+      <nav class="nav-header">
+        <div class="nav-container">
+          <ul>
+            <li><a href="#our-approach">Our approach</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <button class="menu-toggle">☰</button>
+    </header>
+
+    <div class="header">
+      <div class="slides">
+        <div
+          class="slide"
+          style="background-image: url(&quot;/resources/img/img1.png&quot;)"
+        ></div>
+        <div
+          class="slide"
+          style="background-image: url(&quot;/resources/img/img2.png&quot;)"
+        ></div>
+        <div
+          class="slide"
+          style="background-image: url(&quot;/resources/img/img3.png&quot;)"
+        ></div>
+        <div
+          class="slide"
+          style="background-image: url(&quot;/resources/img/img4.png&quot;)"
+        ></div>
+      </div>
+      <div class="dots">
+        <span class="dot active" data-i="0"></span>
+        <span class="dot" data-i="1"></span>
+        <span class="dot" data-i="2"></span>
+        <span class="dot" data-i="3"></span>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="content" id="our-approach">
+        <h1>Our approach</h1>
+
+        <h3 style="color: yellow">We don’t just build software:</h3>
+        <p>
+          We partner with you from day one, guiding you through every step of
+          your project. We’re here to answer your questions, bring clarity when
+          things get complex, and help you make the right decisions along the
+          way.<br> More than just delivering code, we focus on building solutions
+          that truly work, scale, and create real value for your business. From
+          the first conversation to post-launch support, we stay involved,
+          communicate openly, and make sure everything remains aligned with your
+          goals. <br><br>Our team specializes in full-stack development and QA, offering
+          productized services in QA Testing, Web Development, API Development,
+          and Software Engineering — always with a hands-on, collaborative
+          approach.
+        </p>
+      </div>
+      <div class="content" id="services">
+        <h1>Services</h1>
+
+        <h3><i class="ti ti-code"></i> Web Development</h3>
+        <ul>
+          <li>Responsive websites and landing pages</li>
+          <li>Integrations: forms, analytics, automations, libraries</li>
+          <li>Performance optimization</li>
+          <li>Maintenance and improvements</li>
+        </ul>
+
+        <div class="service-card">
+          <h3><i class="ti ti-database"></i> Backend Development</h3>
+          <ul>
+            <li>Scalable server architectures</li>
+            <li>Design and management of databases</li>
+            <li>Complex business logic</li>
+            <li>Authentication and security systems</li>
+          </ul>
+        </div>
+
+        <h3><i class="ti ti-api-app"></i> API Creation</h3>
+        <ul>
+          <li>REST API design and implementation</li>
+          <li>Authentication and security</li>
+          <li>Documentation (Swagger/OpenAPI)</li>
+          <li>Integration with third-party services</li>
+        </ul>
+
+        <h3><i class="ti ti-shield-check"></i> QA Testing</h3>
+        <ul>
+          <li>
+            Functional testing (manual and automated if it is required) for web
+            apps and APIs
+          </li>
+          <li>Test cases, checklists, and QA documentation</li>
+          <li>Bug reports with clear reproduction steps</li>
+          <li>Regression and smoke testing</li>
+          <li>API testing (Postman, Bruno)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="content" id="contact">
+        <h1>Contact</h1>
+        <p>Have a project in mind? Let's talk about it. Fill out the form below and we'll get back to you as soon as possible.</p>
+        
+        <form class="contact-form" id="contactForm" method="POST" action="https://formsubmit.co/xlbstudio7484@gmail.com">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="#contact?sent=true">
+
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="your@email.com">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone (optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <input type="text" id="subject" name="subject" required placeholder="What is this about?">
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Type *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option value="web-dev">Web Development</option>
+              <option value="backend">Backend Development</option>
+              <option value="api">API Creation</option>
+              <option value="qa">QA Testing</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required placeholder="Tell us more about your project..." rows="6"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
